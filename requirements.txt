@@ -1,0 +1,16 @@
+yfinance
+pandas
+plotly
+dash
+dash-bootstrap-components
+scikit-learn
+statsmodels
+tensorflow
+keras
+fastapi
+uvicorn
+requests
+beautifulsoup4
+nltk
+textblob
+gunicorn
